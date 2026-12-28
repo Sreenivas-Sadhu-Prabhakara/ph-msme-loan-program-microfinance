@@ -1,0 +1,6 @@
+{
+  "name": "ph-msme-loan-program-microfinance",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "test": "node --test" }
+}

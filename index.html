@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; form-action 'self'">
+  <title>PH MSME loan-program and microfinance matcher · Open MSME</title>
+  <meta name="description" content="Answer three short steps and see which Philippine MSME loan programs fit your business — P3 through a partner lender, SB Corp direct loans, LANDBANK, DBP, farm credit and microfinance — ranked, with limits, charges, papers and what you save against a 5-6 lender.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:title" content="PH MSME loan-program and microfinance matcher · Open MSME">
+  <meta property="og:description" content="Which formal loan fits your small business in the Philippines, and how much a 5-6 lender would cost you instead.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/accent.css">
+  <link rel="stylesheet" href="assets/tool.css">
+  <script src="assets/theme-init.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">
+        <span class="dot"></span><b>Open MSME</b><span class="tag">loan-program matcher</span>
+      </a>
+      <span class="sp"></span>
+      <a class="home" href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a>
+      <button class="themer" data-themer type="button">Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="eyebrow">Finance · Philippines</div>
+        <h1>MSME loan-program and microfinance matcher</h1>
+        <p class="lede">Three short steps: your business, your papers, the loan. See which formal loans fit, ranked, with the limit, the charge, the papers and where to go — and what the same money would cost from a 5-6 lender.</p>
+        <div class="who">
+          <span class="pill">Micro &amp; small entrepreneurs</span>
+          <span class="pill reg">P3</span>
+          <span class="pill reg">SB Corp</span>
+          <span class="pill reg">BMBE (RA 9178)</span>
+          <span class="pill reg">RSBSA</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <div class="cols calc">
+        <section class="card wizard" aria-labelledby="wiz-h">
+          <h2 id="wiz-h" tabindex="-1">Your case</h2>
+          <ol class="wsteps" aria-label="Steps">
+            <li><button type="button" data-go="1">1 · Business</button></li>
+            <li><button type="button" data-go="2">2 · Papers</button></li>
+            <li><button type="button" data-go="3">3 · Loan</button></li>
+          </ol>
+
+          <div class="step" data-step="1">
+            <h3 tabindex="-1">Step 1 of 3 — your business</h3>
+            <div class="field">
+              <label id="type-l">What kind of business?</label>
+              <div class="seg" role="group" aria-labelledby="type-l">
+                <button type="button" data-q="type" data-v="retail">Store / sari-sari / trading</button>
+                <button type="button" data-q="type" data-v="food">Food</button>
+                <button type="button" data-q="type" data-v="making">Making or processing</button>
+                <button type="button" data-q="type" data-v="services">Services</button>
+                <button type="button" data-q="type" data-v="professional">Licensed professional's practice</button>
+                <button type="button" data-q="type" data-v="farm">Farming or fishing</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="months">Months in operation <span class="hint">0 if not started</span></label>
+              <div class="inp has-suf"><input type="text" inputmode="numeric" id="months" data-k="months" autocomplete="off" placeholder="e.g. 18" aria-describedby="months-e"><span class="suf">months</span></div>
+              <p class="fine" id="months-e" data-echo="months"></p>
+            </div>
+            <div class="field checks" id="started-f" hidden>
+              <label><input type="checkbox" data-c="started"> <span>I got training or a starter kit from a lender, the LGU or a government agency</span></label>
+            </div>
+            <div class="field">
+              <label for="assets">Total assets, <strong>excluding land</strong> <span class="hint">optional — stock, equipment, cash, including what loans bought</span></label>
+              <div class="inp has-pre"><span class="pre">₱</span><input type="text" inputmode="decimal" id="assets" data-k="assets" autocomplete="off" placeholder="e.g. 250,000" aria-describedby="assets-e"></div>
+              <p class="fine" id="assets-e" data-echo="assets"></p>
+            </div>
+            <div class="field">
+              <label id="fil-l">Filipino-owned? <span class="hint">fully for a sole proprietor or partnership, 60% or more for a corporation</span></label>
+              <div class="seg" role="group" aria-labelledby="fil-l">
+                <button type="button" data-q="filipino" data-v="yes">Yes</button>
+                <button type="button" data-q="filipino" data-v="no">No</button>
+              </div>
+            </div>
+            <div class="field checks">
+              <label><input type="checkbox" data-c="woman"> <span>The business is owned by a woman</span></label>
+            </div>
+          </div>
+
+          <div class="step" data-step="2" hidden>
+            <h3 tabindex="-1">Step 2 of 3 — your papers</h3>
+            <fieldset class="field checks">
+              <legend>Tick what you have now, valid</legend>
+              <label><input type="checkbox" data-c="dti"> <span>DTI business name registration</span></label>
+              <label><input type="checkbox" data-c="mayor"> <span>Mayor's permit</span></label>
+              <label><input type="checkbox" data-c="brgy"> <span>Barangay business permit</span></label>
+            </fieldset>
+            <div class="field">
+              <label id="bmbe-l">BMBE certificate (Barangay Micro Business Enterprise)</label>
+              <div class="seg" role="group" aria-labelledby="bmbe-l">
+                <button type="button" data-q="bmbe" data-v="yes">I have one</button>
+                <button type="button" data-q="bmbe" data-v="no">No</button>
+              </div>
+            </div>
+            <div class="field" id="until-f" hidden>
+              <label for="bmbeUntil">Valid until <span class="hint">the date printed on the certificate</span></label>
+              <input type="date" id="bmbeUntil" data-k="bmbeUntil">
+            </div>
+            <div class="field" id="rsbsa-f" hidden>
+              <label id="rsbsa-l">Registered in the RSBSA? <span class="hint">farmers' and fisherfolk registry</span></label>
+              <div class="seg" role="group" aria-labelledby="rsbsa-l">
+                <button type="button" data-q="rsbsa" data-v="yes">Yes</button>
+                <button type="button" data-q="rsbsa" data-v="no">No</button>
+              </div>
+            </div>
+            <div class="field">
+              <label id="pd-l">Behind on any loan now (past due)?</label>
+              <div class="seg" role="group" aria-labelledby="pd-l">
+                <button type="button" data-q="pastDue" data-v="no">No</button>
+                <button type="button" data-q="pastDue" data-v="yes">Yes</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="step" data-step="3" hidden>
+            <h3 tabindex="-1">Step 3 of 3 — the loan</h3>
+            <div class="field">
+              <label for="amount">Amount you need</label>
+              <div class="inp has-pre"><span class="pre">₱</span><input type="text" inputmode="decimal" id="amount" data-k="amount" autocomplete="off" placeholder="e.g. 50,000" aria-describedby="amount-e"></div>
+              <p class="fine" id="amount-e" data-echo="amount"></p>
+            </div>
+            <div class="field">
+              <label id="purpose-l">What is it for?</label>
+              <div class="seg" role="group" aria-labelledby="purpose-l">
+                <button type="button" data-q="purpose" data-v="wc">Stock or working capital</button>
+                <button type="button" data-q="purpose" data-v="equip">Equipment or vehicle</button>
+                <button type="button" data-q="purpose" data-v="farm">Farm or fishing production</button>
+                <button type="button" data-q="purpose" data-v="other">Something else</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="need">For how long? <span class="hint">optional — needed for the cost comparison</span></label>
+              <div class="inp has-suf"><input type="text" inputmode="numeric" id="need" data-k="need" autocomplete="off" placeholder="e.g. 6" aria-describedby="need-e"><span class="suf">months</span></div>
+              <p class="fine" id="need-e">A month is counted as 30 days.</p>
+            </div>
+            <div class="field">
+              <label for="city">City or municipality <span class="hint">optional — used to say where to go</span></label>
+              <input type="text" id="city" data-k="city" autocomplete="address-level2" placeholder="e.g. Tacloban City">
+            </div>
+            <div class="field">
+              <label id="cal-l">Was the business hit by a typhoon, flood, fire or other calamity?</label>
+              <div class="seg" role="group" aria-labelledby="cal-l">
+                <button type="button" data-q="calamity" data-v="yes">Yes</button>
+                <button type="button" data-q="calamity" data-v="no">No</button>
+              </div>
+            </div>
+            <fieldset class="field fs56">
+              <legend>The 5-6 lender you would otherwise use</legend>
+              <div class="row2">
+                <div class="field">
+                  <label for="fsRate">Charge per cycle</label>
+                  <div class="inp has-suf"><input type="text" inputmode="decimal" id="fsRate" data-k="fsRate" autocomplete="off" aria-describedby="fs-e"><span class="suf">%</span></div>
+                </div>
+                <div class="field">
+                  <label for="fsDays">Cycle length</label>
+                  <div class="inp has-suf"><input type="text" inputmode="numeric" id="fsDays" data-k="fsDays" autocomplete="off" placeholder="e.g. 30" aria-describedby="fs-e"><span class="suf">days</span></div>
+                </div>
+              </div>
+              <p class="fine" id="fs-e">“5-6” means borrow ₱5, repay ₱6: 20% a cycle. Type the cycle your lender uses — the days until the ₱6 must be paid back.</p>
+            </fieldset>
+          </div>
+
+          <p class="fine err" id="step-err" role="alert"></p>
+          <div class="btnrow wnav">
+            <button class="btn ghost" id="back" type="button">Back</button>
+            <button class="btn primary" id="next" type="button">Next</button>
+          </div>
+        </section>
+
+        <section class="card sticky" aria-live="polite">
+          <h2>Where to start</h2>
+          <div class="result-primary">
+            <div class="k" id="best-k">Answer the three steps</div>
+            <div class="v" id="best">—</div>
+            <div class="sub" id="best-sub">Nothing you type leaves this browser.</div>
+          </div>
+          <div id="errors" class="note" hidden></div>
+          <table class="breakdown">
+            <tbody>
+              <tr><td>Amount</td><td class="num" id="r-amount">—</td></tr>
+              <tr><td>From a 5-6 lender <span class="hint" id="r-fs-n"></span></td><td class="num" id="r-fs">—</td></tr>
+              <tr><td>Best-ranked program, at most <span class="hint" id="r-best-n"></span></td><td class="num" id="r-bestcost">—</td></tr>
+              <tr class="total"><td>You keep, at least</td><td class="num" id="r-gap">—</td></tr>
+              <tr><td>Programs: fit / check first</td><td class="num" id="r-count">—</td></tr>
+            </tbody>
+          </table>
+          <p class="fine" id="r-why"></p>
+          <div class="btnrow">
+            <button class="btn ghost" id="print" type="button">Print / Save PDF</button>
+            <button class="btn ghost" id="reset" type="button">Start over</button>
+          </div>
+        </section>
+      </div>
+
+      <div id="results" hidden>
+        <p class="note" id="changed" hidden></p>
+        <p class="note" id="bmbe-note"></p>
+        <section class="card">
+          <h2 id="ranked-h" tabindex="-1">Programs ranked for your case</h2>
+          <p class="fine legend"><span class="st fits">Fits</span> on what you told us · <span class="st check">Check first</span> fits only if the “?” points hold · <span class="st no">Not a fit</span> ruled out, with the reason</p>
+          <p class="fine">Order: fits first, then the lowest cost for your amount and months, then the order P3, SB Corp, LANDBANK, DBP, farm credit, microfinance. “Fits” is not approval: the lender decides.</p>
+          <div id="programs"></div>
+        </section>
+
+        <section class="card">
+          <h2>Papers to collect</h2>
+          <p class="fine">One list for every program still in play. These are the usual papers; the lender's own list is final. Ticks are saved in this browser.</p>
+          <ul id="checklist" class="docs"></ul>
+        </section>
+      </div>
+
+      <section class="card">
+        <details class="assumptions params" id="params-d">
+          <summary>Program terms <span class="hint">check current rules — edit if they have changed</span></summary>
+          <p>Money in pesos, rates in per cent a month. Each term shows where it came from. Terms marked <span class="st unv">no source</span> ship empty: type what the lender tells you. Changes are saved in this browser only.</p>
+          <div id="params"></div>
+          <div class="btnrow"><button class="btn ghost" id="params-reset" type="button">Restore sourced terms</button></div>
+        </details>
+      </section>
+
+      <section class="prose">
+        <h2>How it works</h2>
+        <p>Each program is a short list of conditions. The tool tests your answers against each one and shows a tick, a cross or a question mark, so you can see why a program fits or not. A question mark means the tool cannot see that condition, or has no sourced figure for it: ask the lender.</p>
+        <p><strong>P3</strong> (Pondo sa Pagbabago at Pag-asenso) is SB Corp money lent to you by a partner microfinance lender, cooperative or rural bank, up to ₱300,000 at no more than 2.5% a month all-in. <strong>SB Corp's direct loans</strong> are separate programs: ERF for businesses hit by a calamity, WEF for women-owned businesses, BEF for new or expanding ones, and RISE UP. <strong>LANDBANK and DBP</strong> must keep a credit window for registered BMBEs. <strong>ACPC farm credit</strong> asks for RSBSA registration.</p>
+        <p><strong>The 5-6 comparison.</strong> A 5-6 lender charges about 20% per cycle. To keep the money for your whole period you re-borrow each cycle, and every started cycle is charged in full. Against it the tool puts each program's <em>highest</em> possible cost: the rate cap on the full amount, with no credit for paying the balance down. So “you keep” is the least you would save; the real saving is usually larger. For the effective yearly rate of any loan, use the <a href="https://sreenivas-sadhu-prabhakara.github.io/flat-vs-reducing-apr-exposer/">flat-vs-reducing APR exposer</a>.</p>
+        <details class="assumptions">
+          <summary>Assumptions &amp; limits</summary>
+          <p>P3 terms are from SB Corp's slides to the Microfinance Council, August 2026; one 2026 guide still says ₱200,000, so a loan between ₱200,000 and ₱300,000 shows “Check first”. SB Corp direct-loan terms are from its Citizen's Charter 2026, 1st edition. BMBE rules are from RA 9178 as amended by RA 10644: assets excluding land of ₱3,000,000 or less, a certificate from a DTI Negosyo Center valid two years, at most ₱1,000 in fees, and no licensed professionals' services.</p>
+          <p>We found no sourced 2026 terms for LANDBANK, DBP, ACPC farm credit or microfinance lenders' own loans, so their limits and rates ship empty and those programs never show better than “Check first”. A bill to cap P3 at 1% a month is not law.</p>
+          <p>Amounts are held as whole centavos and compared exactly; limits are inclusive (exactly ₱300,000 is within P3). Costs round half up to the centavo. Documentary stamp tax, savings, CBU and insurance deductions are not counted. Your answers are saved only in this browser's local storage, which anyone using this browser profile can read.</p>
+        </details>
+        <div class="note">A guide to which door to knock on, not a loan offer and not financial advice. The lender decides on your record and your business. Ask every lender for its written disclosure of the full charge before you sign. Related tools: <a href="https://sreenivas-sadhu-prabhakara.github.io/paluwagan-rosca-manager/">paluwagan manager</a>, <a href="https://sreenivas-sadhu-prabhakara.github.io/merchant-advance-bnpl-true-cost-decoder/">merchant-advance true-cost decoder</a>.</div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <span>Open MSME · open-source tool for MSMEs in India &amp; the Philippines · MIT</span>
+      <span><a href="https://sreenivas-sadhu-prabhakara.github.io/openmsme/">All tools</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/ui.js"></script>
+  <script src="assets/programs.js"></script>
+  <script src="assets/matcher.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
