@@ -184,10 +184,10 @@
     res.hidden = !!out.errors.length;
     if (out.errors.length) { blankSummary("Fix the inputs", "—", "See the message below."); return; }
 
-    var best = out.best, bp = out.bestPriced, fs = out.fiveSix;
-    text("best-k", best.status === "fits" ? "Start with" : "Nothing fits outright — ask first at");
-    text("best", best.short);
-    text("best-sub", best.where);
+    var bp = out.bestPriced, fs = out.fiveSix;
+    text("best-k", out.lead.k);
+    text("best", out.lead.v);
+    text("best-sub", out.lead.sub);
     text("r-amount", M.formatPesos(out.q.amount));
     text("r-fs", fs ? M.formatPesos(fs.cost) : "—");
     text("r-fs-n", fs ? "(" + fs.cycles + " cycle" + (fs.cycles > 1 ? "s" : "") + ", " + M.formatRate(fs.monthly) + " a month)" : "");
@@ -198,7 +198,7 @@
     text("r-why", !out.q.need ? "Type how many months you need the money to compare costs."
       : !fs ? "Type the 5-6 cycle length in step 3 to see what you keep."
       : !bp ? "No program still in play has a sourced rate to compare."
-      : "“At most” is the program's rate cap on the full amount; the 5-6 figure assumes you re-borrow each cycle. The real gap is usually larger.");
+      : "“At most” is the program's rate cap on the full amount; the 5-6 figure assumes you re-borrow each cycle. Not counted: documentary stamp tax and insurance premiums, which a formal lender may add.");
 
     $("changed").hidden = !out.changed.length;
     text("changed", out.changed.length ? "You changed these sourced terms, and the results use your figures: " + out.changed.join("; ") + "." : "");

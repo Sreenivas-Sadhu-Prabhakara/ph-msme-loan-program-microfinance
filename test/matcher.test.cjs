@@ -213,3 +213,34 @@ test("every default term round-trips through its edit text", () => {
   const P = M.defaultParams();
   for (const m of Pg.PARAMS) assert.equal(M.parseParam(m.key, M.paramString(m, P[m.key])), P[m.key], m.key);
 });
+
+// Review (MSME-671): bugs found by the reviewer, each pinned by a test.
+test("review: when every program is ruled out the headline says so (the page used to throw and keep the old result)", () => {
+  const out = run({ amount: "5,000,000" }, { riseMax: "1,000,000", lbpMax: "2,000,000", dbpMax: "3,000,000", mfiMax: "150,000" });
+  assert.deepEqual(out.errors, []);
+  assert.equal(out.counts.fits + out.counts.check, 0);
+  assert.equal(out.best, null);
+  assert.match(out.lead.k, /Nothing fits/);
+  assert.match(out.lead.sub, /condition that rules it out/);
+  const ok = run({});
+  assert.equal(ok.lead.k, "Start with");
+  assert.equal(ok.lead.v, ok.best.short);
+});
+
+test("review: BEF asks for a mayor's permit, so a BMBE certificate or barangay papers alone do not make it fit", () => {
+  const noMayor = run({ months: "6", mayor: false, brgy: true, bmbe: "yes", bmbeUntil: "2027-08-01", amount: "80,000" });
+  const bef = by(noMayor, "bef");
+  assert.equal(bef.status, "check");
+  assert.match(bef.checks.find((c) => c.ok === null).text, /mayor's permit/);
+  assert.equal(by(noMayor, "erf").checks.find((c) => /BMBE/.test(c.text)).ok, true, "ERF still takes the BMBE certificate");
+  const paper = noMayor.checklist.find((d) => d.for.includes("SB Corp BEF") && /permit/i.test(d.text));
+  assert.match(paper.text, /^Mayor's permit/);
+  assert.equal(by(run({ months: "6", mayor: true }), "bef").status, "fits");
+});
+
+test("review: WEF's section states no Filipino-ownership rule, so it is a question, not a rule-out", () => {
+  const out = run({ woman: true, filipino: "no", amount: "80,000" });
+  assert.equal(by(out, "wef").status, "check");
+  assert.match(by(out, "wef").checks.find((c) => /Filipino/.test(c.text)).text, /does not state/);
+  assert.equal(by(out, "erf").status, "no", "ERF states the rule, so it still rules out");
+});

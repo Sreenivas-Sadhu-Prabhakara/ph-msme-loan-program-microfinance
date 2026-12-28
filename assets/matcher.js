@@ -186,6 +186,11 @@
       : "Get a mayor's permit, a BMBE certificate, or barangay permits for last year and this year with a barangay certification of a year in operation.");
     return ck(null, "Above " + formatPesos(lim) + " SB Corp asks for a valid BMBE certificate or a valid mayor's permit. Get one first.");
   }
+  // BEF's own checklist (charter pp. 32-33) asks for a mayor's permit, with no BMBE or barangay alternative.
+  function befPapers(q) {
+    return q.mayor ? ck(true, "Valid mayor's permit.")
+      : ck(null, "BEF asks for a mayor's permit (PEZA registration for a PEZA locator). Get one first.");
+  }
   function pastDueCheck(q) {
     return q.pastDue === "no" ? ck(true, "No past-due loan, as you said.")
       : q.pastDue === "yes" ? ck(null, "SB Corp turns down borrowers with a past-due SB Corp loan or an unresolved major negative credit finding. Settle it first.")
@@ -229,6 +234,8 @@
         : ck(null, "ERF is only for businesses hit by a calamity. You did not say."));
     }); },
     wef: function (q, P, bm) { return sb(q, P, bm, "wef", "WEF", [P.wefMin, P.wefMax, P.wefFee], function (c) {
+      // the charter's WEF section states no Filipino-ownership rule: ask, never rule out on it
+      if (q.filipino === "no") c[2] = ck(null, "The WEF section of SB Corp's charter does not state a Filipino-ownership rule, though SB Corp's other loans have one. Ask SB Corp.");
       c.unshift(q.woman ? ck(true, "Woman-owned business.") : ck(false, "WEF is only for women-owned businesses."));
       if (P.wefMonths !== null) c.splice(1, 0, trackCheck(q, P.wefMonths, "WEF"));
     }); },
@@ -261,7 +268,7 @@
     }
   };
   function sb(q, P, bm, id, short, t, extra, moreFacts) {
-    var c = [inRange(q, t[0], t[1], short), assetCheck(q, P.sbAssets, "SB Corp"), filipinoCheck(q), sbPapers(q, P, bm), pastDueCheck(q)];
+    var c = [inRange(q, t[0], t[1], short), assetCheck(q, P.sbAssets, "SB Corp"), filipinoCheck(q), id === "bef" ? befPapers(q) : sbPapers(q, P, bm), pastDueCheck(q)];
     var term = termCheck(q, P); if (term) c.push(term);
     extra(c);
     var cost = null;
@@ -343,10 +350,13 @@
 
     var open = results.filter(function (r) { return r.status !== "no"; });
     var priced = open.filter(function (r) { return r.cost; });
+    var best = open[0] || null;
     return {
+      lead: best ? { k: best.status === "fits" ? "Start with" : "Nothing fits outright — ask first at", v: best.short, sub: best.where }
+        : { k: "Nothing fits on what you told us", v: "No program", sub: "Each card below names the condition that rules it out. Check any program terms you typed." },
       errors: [], q: q, results: results, checklist: checklist, bmbe: bmbeAdvice(q, P, bm), fiveSix: fs,
       // the headline gap uses the best-ranked program with a cost, so a "fits" program beats a cheaper "check first" one
-      best: open[0] || null, bestPriced: priced[0] || null,
+      best: best, bestPriced: priced[0] || null,
       counts: { fits: results.filter(function (r) { return r.status === "fits"; }).length, check: results.filter(function (r) { return r.status === "check"; }).length },
       changed: issues.changed
     };

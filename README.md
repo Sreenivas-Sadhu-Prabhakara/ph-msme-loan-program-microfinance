@@ -17,7 +17,7 @@ lender**. Part of **Open MSME**, free tools for micro and small businesses in In
   certificate, it says whether one may be open to you (assets excluding land, licensed professionals excluded).
 - **True-cost gap against a 5-6 lender**: the 5-6 cost (every started cycle charged in full) set against each
   program's **highest possible** cost (its rate cap on the full amount, with no credit for paying it down). So
-  "you keep at least" is a floor, never an overstatement.
+  "you keep at least" is a floor, except that documentary stamp tax and insurance premiums are not counted.
 - One merged checklist of papers, saved as you tick it. Print / Save PDF. Every term is editable, with its source.
 
 ## Who it's for
@@ -34,9 +34,9 @@ Center staff, cooperative officers and microfinance loan officers who help them.
 | BMBE certificate from DTI Negosyo Centers only, valid 2 years, fee at most ₱1,000 (RA 10644, Go Negosyo Act) | BMBE validity and advice | [RA 10644, lawphil](https://lawphil.net/statutes/repacts/ra2014/ra_10644_2014.html) (law_check, 22 Dec 2026) |
 | P3 through partner lenders: up to ₱300,000 per micro borrower; up to 2.5% a month all-in (savings, CBU, insurance outside the cap); 6 months' track record, or a start-up with training or a starter kit; assets up to ₱15M net of land; DTI registration, mayor's permit or barangay business permit; ID, barangay clearance | P3 rules and cost | [SB Corp slides, Microfinance Council plenary, Aug 2026](https://microfinancecouncil.org/wp-content/uploads/2026/08/Plenary_SBCorp_Rebecca-Ancanan.pdf) (29 Dec 2026) |
 | One 2026 guide still gives ₱200,000 for P3 | ₱200,000 to ₱300,000 is "Check first" | [businessdiary.com.ph](https://businessdiary.com.ph/59085/complete-guide-to-sb-corp-p3-loans-for-small-businesses-2026/) (law_check, 22 Dec 2026) |
-| SB Corp direct loans: assets up to ₱100M excluding land; Filipino-owned; no past-due SB Corp loan; above ₱100,000 a valid BMBE certificate or mayor's permit (at or below, barangay permits and a certification also do) | SB Corp checks and checklist | [SB Corp Citizen's Charter 2026, 1st ed.](https://sbcorp.gov.ph/wp-content/uploads/2026/03/Small-Business-Corporation_CC_2026-1st-Edition.pdf) (29 Dec 2026) |
+| SB Corp direct loans: assets up to ₱100M excluding land; Filipino-owned; no past-due SB Corp loan; for RISE UP, ERF and WEF, above ₱100,000 a valid BMBE certificate or mayor's permit (at or below, barangay permits and a certification also do); BEF asks for a mayor's permit (charter pp. 32-33) | SB Corp checks and checklist | [SB Corp Citizen's Charter 2026, 1st ed.](https://sbcorp.gov.ph/wp-content/uploads/2026/03/Small-Business-Corporation_CC_2026-1st-Edition.pdf) (29 Dec 2026) |
 | ERF: calamity-hit area; ₱30,000 to ₱300,000; 0% for 12 months, then 1% a month on diminishing balance; 2% fee; up to 3 years; no collateral | ERF rules and cost | same |
-| WEF micro: women-owned; at least 1 year; ₱30,000 to ₱300,000; same rate; 2% fee; no collateral | WEF rules and cost | same |
+| WEF micro: women-owned; at least 1 year (no Filipino-ownership rule stated in its section, so that is shown as "?"); ₱30,000 to ₱300,000; same rate; 2% fee; no collateral | WEF rules and cost | same |
 | BEF: ₱50,000 to ₱3M, up to 80% of project cost; mainly under 1 year in operation; same rate; 3% fee; no collateral | BEF rules and cost | same |
 | RISE UP micro: at least 1 year in operation (limit and rate not in the section read) | RISE UP rules; limit and rate user-set | same |
 | ACPC credit asks for RSBSA registration; KAYA: ages 18 to 30, up to ₱500,000, 0% plus service fee up to 3.5% (undated page) | farm credit rule; figures only as a hint | [ACPC KAYA page](https://acpc.gov.ph/kapital-access-for-young-agripreneurs-kaya/) (29 Dec 2026) |

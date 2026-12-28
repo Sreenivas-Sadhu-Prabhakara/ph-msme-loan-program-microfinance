@@ -25,7 +25,7 @@
 
     // SB Corp direct (retail) loans: SB Corp Citizen's Charter 2026, 1st edition
     { key: "sbAssets", group: "SB Corp direct loans", label: "Largest asset size, excluding land", unit: "peso", def: "100,000,000", src: CHARTER, date: "Mar 2026", note: "Same for RISE UP, ERF, BEF and WEF." },
-    { key: "sbPapers", group: "SB Corp direct loans", label: "Loan size that needs a BMBE certificate or mayor's permit", unit: "peso", def: "100,000", src: CHARTER, date: "Mar 2026", note: "Above this. At or below it, barangay permits and a barangay certification also do." },
+    { key: "sbPapers", group: "SB Corp direct loans", label: "Loan size that needs a BMBE certificate or mayor's permit", unit: "peso", def: "100,000", src: CHARTER, date: "Mar 2026", note: "Above this. At or below it, barangay permits and a barangay certification also do. RISE UP, ERF and WEF; BEF asks for a mayor's permit." },
     { key: "sbFree", group: "SB Corp direct loans", label: "Interest-free months (ERF, BEF, WEF)", unit: "months", def: "12", src: CHARTER, date: "Mar 2026", note: "" },
     { key: "sbRate", group: "SB Corp direct loans", label: "Interest after that, per month, diminishing balance", unit: "pct", def: "1", src: CHARTER, date: "Mar 2026", note: "" },
     { key: "sbTerm", group: "SB Corp direct loans", label: "Longest term (ERF, BEF, WEF)", unit: "months", def: "36", src: CHARTER, date: "Mar 2026", note: "" },
@@ -69,6 +69,7 @@
     sales: "Proof of sales",
     sbPermitLow: "For ₱100,000 or less: barangay permits for last year and this year with a barangay certification of at least one year in operation, or a valid BMBE certificate, or a valid mayor's permit",
     sbPermitHigh: "Above ₱100,000: a valid BMBE certificate or a valid mayor's permit",
+    mayorPermit: "Mayor's permit (PEZA registration for a PEZA locator)",
     plan: "Business plan showing the total project cost",
     calamity: "Proof the business is in an area hit by the calamity (ask SB Corp what it accepts)",
     rsbsa: "Proof of RSBSA registration",
@@ -103,7 +104,7 @@
       what: "A direct SB Corp loan mainly for businesses under a year old or adding a new product line, up to 80% of the project cost.",
       where: "SB Corp: apply through its online application or a Regional Lending Office.",
       collateral: "None (charter: “N/A”).",
-      docs: ["id", "photos", "account", "sales", "sbPermit", "plan", "disclosure"], src: CHARTER, date: "Mar 2026"
+      docs: ["id", "photos", "account", "sales", "mayorPermit", "plan", "disclosure"], src: CHARTER, date: "Mar 2026"
     },
     rise: {
       name: "SB Corp RISE UP — Micro Multi-Purpose Lending Facility", short: "SB Corp RISE UP", lender: "sbcorp",
